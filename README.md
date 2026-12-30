@@ -1,4 +1,5 @@
-# DAS CAFE ☕
+# DAS CAFE ![Uploading CoffeeDramaGIF.gif…]()
+
  
 A full-stack café website and management system for **DAS CAFE**, combining a customer-facing dining experience with an owner operations workspace.
 
