@@ -1327,7 +1327,7 @@ function renderMonthly() {
         <div class="target-card">
           <div class="target-card-label">Food Cost %</div>
           <div class="target-card-actual ${foodCostPct <= s.foodCostTarget ? 'target-ok' : 'target-bad'}">${foodCostPct.toFixed(1)}%</div>
-          <div class="target-card-target">Target: ≤ ${s.foodCostTarget}%</div>
+          <div class="target-card-target">Target: ≤ ${Number(s.foodCostTarget)}%</div>
         </div>
         <div class="target-card">
           <div class="target-card-label">Labour Cost %</div>
@@ -1337,12 +1337,12 @@ function renderMonthly() {
         <div class="target-card">
           <div class="target-card-label">Operating Cost %</div>
           <div class="target-card-actual ${opCostPct <= s.operatingCostTarget ? 'target-ok' : 'target-bad'}">${opCostPct.toFixed(1)}%</div>
-          <div class="target-card-target">Target: ≤ ${s.operatingCostTarget}%</div>
+          <div class="target-card-target">Target: ≤ ${Number(s.operatingCostTarget)}%</div>
         </div>
         <div class="target-card">
           <div class="target-card-label">Profit %</div>
           <div class="target-card-actual ${profitPct >= s.profitTarget ? 'target-ok' : 'target-bad'}">${profitPct.toFixed(1)}%</div>
-          <div class="target-card-target">Target: ≥ ${s.profitTarget}%</div>
+          <div class="target-card-target">Target: ≥ ${Number(s.profitTarget)}%</div>
         </div>
       </div>
     </div>
